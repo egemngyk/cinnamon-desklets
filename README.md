@@ -17,8 +17,6 @@ Explore the repositories to discover available desklets, their features, install
 
 A customizable weekly planner desklet for Cinnamon.
 
-<img src="https://raw.githubusercontent.com/egemngyk/desklet-template/main/A%20clean%2C%20modular%2C%20and%20modern%20starter%20template%20for%20developing%20Linux%20Mint%20Cinnamon%20desklets%20with%20hot-reload%20theming%20and%20boxed%20settings%20schema." width="300" alt="Desklet Template screenshot">
-
 ### [Event Countdown](https://github.com/egemngyk/event-countdown)
 
 **Version:** `1.0.0`
