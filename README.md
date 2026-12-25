@@ -11,23 +11,11 @@ Explore the repositories to discover available desklets, their features, install
 
 <!-- PROJECTS_LIST_START -->
 
-### [Desklet Template](https://github.com/egemngyk/desklet-template)
-
-**Version:** `1.0.0`
-
-A customizable weekly planner desklet for Cinnamon.
-
 ### [Event Countdown](https://github.com/egemngyk/event-countdown)
 
 **Version:** `1.0.0`
 
 Configurable event countdown desklet for Linux Mint Cinnamon with breakdown cards, single-unit modes, decimal/sub-unit display, TR/EN UI and customizable styling.
-
-### [Weekly Planner](https://github.com/egemngyk/weekly-planner-desklet)
-
-**Version:** `1.2.0`
-
-Multi-instance weekly planner desklet for Cinnamon (Linux Mint) with recurring and date-bound entries, task tracking, and per-instance theming.
 
 <!-- PROJECTS_LIST_END -->
 
